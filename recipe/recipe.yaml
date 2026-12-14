@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.15"
+  version: "0.3.16"
   miniz_version: "3.1.2"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/kuba--/zip/archive/refs/tags/v${{ version }}%2Bminiz.${{ miniz_version }}.tar.gz
-  sha256: f56715060752d2c59da91cca7b862bb44095fe12f0283ee265f73e7e139db380
+  sha256: bc7d4aa460d77bd5e6663803094ed87d9793c59de1ad2fd3ffaeb222a58f4f90
   patches:
     - cmake-library.patch
 
